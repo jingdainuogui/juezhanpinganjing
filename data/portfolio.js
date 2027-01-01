@@ -1,16 +1,16 @@
-window.PORTFOLIO_UPDATED_AT = "暂未同步（展示本地快照）";
-window.PORTFOLIO_SYNC_STATUS = "部分平台同步失败：Bilibili: Bilibili archive API returned -799 | Douyin: Unexpected end of JSON input";
+window.PORTFOLIO_UPDATED_AT = "2027/1/2 03:39:16";
+window.PORTFOLIO_SYNC_STATUS = "部分平台同步失败：Douyin: Unexpected end of JSON input";
 window.PORTFOLIO_ITEMS = [
   {
     "platform": "bilibili",
-    "bvid": "BV1YkeqezEGV",
-    "cid": 500001627722908,
-    "title": "中单很强的话应该怎么样躺。",
-    "cover": "assets/portfolio-covers/7a1e149a3fff43a7.jpg",
-    "duration": 231,
-    "view": 697,
-    "like": 16,
-    "pubdate": 1721964896,
-    "link": "https://www.bilibili.com/video/BV1YkeqezEGV/"
+    "bvid": "BV1J1FHeQEeJ",
+    "cid": 28121629570,
+    "title": "被森林夸了，开心",
+    "cover": "assets/portfolio-covers/a8d2abfa21e72472.jpg",
+    "duration": 141,
+    "view": 89,
+    "like": 0,
+    "pubdate": 1738043500,
+    "link": "https://www.bilibili.com/video/BV1J1FHeQEeJ/"
   }
 ];
